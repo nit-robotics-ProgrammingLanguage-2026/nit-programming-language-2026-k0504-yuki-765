@@ -1,2 +1,14 @@
 #include <stdio.h>
-int main(void){int a;scanf("%d",&a);int f=!(a<0||(a>=10&&a<12)||a>=15);if(f==1){printf("OK");}else{printf("NG");}return 0;}
+
+int main(void) {
+    int hal;
+    scanf("%d", &hal);
+    int f105 = !(hal < 0 || (hal >= 10 && hal < 12) || hal >= 15);// ゼロより小いさく、10以上12未満、15以上の場合はNGが表示
+    if (f105 == 1) {
+        printf("OK");//OK
+    } else {
+        printf("NG");
+    }
+
+    return 0;
+}
